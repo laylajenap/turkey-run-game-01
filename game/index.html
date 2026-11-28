@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble's Great Escape — a turkey escape game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1a0e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; background: #f7c873; image-rendering: auto; }
+  #fallback { color: #fff3d6; font: 16px/1.5 system-ui, sans-serif; text-align: center; padding: 2em; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Gobble's Great Escape: a turkey runs from the farmer, dodging the oven and the carving knife"></canvas>
+  <noscript><p id="fallback">Gobble's Great Escape needs JavaScript to play.</p></noscript>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
